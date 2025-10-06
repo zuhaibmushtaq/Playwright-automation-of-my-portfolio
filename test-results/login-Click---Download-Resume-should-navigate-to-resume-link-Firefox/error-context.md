@@ -1,0 +1,73 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - banner [ref=e2]:
+    - navigation [ref=e3]:
+      - link "Home" [ref=e4] [cursor=pointer]:
+        - /url: "#home"
+      - link "Experience" [ref=e5] [cursor=pointer]:
+        - /url: "#experience"
+      - link "Skills" [ref=e6] [cursor=pointer]:
+        - /url: "#skills"
+      - link "Languages" [ref=e7] [cursor=pointer]:
+        - /url: "#languages"
+      - link "Contact" [ref=e8] [cursor=pointer]:
+        - /url: "#contact"
+  - generic [ref=e9]:
+    - img "Profile Photo" [ref=e10]
+    - heading "Zuhaib Mushtaq" [level=1] [ref=e11]
+    - paragraph [ref=e12]: QA Lead | AI Enthusiast | Problem Solver
+    - generic [ref=e13]:
+      - link "🔗 LinkedIn" [ref=e14] [cursor=pointer]:
+        - /url: https://www.linkedin.com/in/zuhaibmushtaq/
+      - link "💻 GitHub" [ref=e15] [cursor=pointer]:
+        - /url: https://github.com/zuhaibmushtaq
+    - link "Download Resume" [active] [ref=e16] [cursor=pointer]:
+      - /url: Zuhaib Mushtaq.pdf
+  - generic [ref=e17]:
+    - heading "Experience" [level=2] [ref=e18]
+    - list [ref=e19]:
+      - listitem [ref=e20]:
+        - generic [ref=e21]: QA Lead @
+        - link "Workspan" [ref=e22] [cursor=pointer]:
+          - /url: https://www.workspan.com
+        - text: (January 2023 – Present)
+      - listitem [ref=e23]:
+        - generic [ref=e24]: Associate QA Lead @
+        - link "Workspan" [ref=e25] [cursor=pointer]:
+          - /url: https://www.workspan.com
+        - text: (April 2022 – December 2022)
+      - listitem [ref=e26]:
+        - generic [ref=e27]: Senior QA Engineer @
+        - link "BQE" [ref=e28] [cursor=pointer]:
+          - /url: https://www.bqe.com
+        - text: (May 2015 - April 2022)
+  - generic [ref=e29]:
+    - heading "Skills" [level=2] [ref=e30]
+    - list [ref=e31]:
+      - listitem [ref=e32]: Functional Testing
+      - listitem [ref=e33]: Performance Testing
+      - listitem [ref=e34]: Security Testing
+      - listitem [ref=e35]: API Testing
+      - listitem [ref=e36]: Selenium
+      - listitem [ref=e37]: Business Intelligence
+      - listitem [ref=e38]: Agile
+      - listitem [ref=e39]: SQL
+      - listitem [ref=e40]: AI/ML
+  - generic [ref=e41]:
+    - heading "Languages I Know" [level=2] [ref=e42]
+    - list [ref=e43]:
+      - listitem [ref=e44]: English
+      - listitem [ref=e45]: Hindi
+      - listitem [ref=e46]: Urdu
+  - generic [ref=e47]:
+    - heading "Contact Me" [level=2] [ref=e48]
+    - generic [ref=e49]:
+      - textbox "Your Name" [ref=e50]
+      - textbox "Your Email" [ref=e51]
+      - textbox "Your Message" [ref=e52]
+      - button "Send Message" [ref=e53] [cursor=pointer]
+  - contentinfo [ref=e54]:
+    - paragraph [ref=e55]: © 2025 Zuhaib Mushtaq | All Rights Reserved
+```

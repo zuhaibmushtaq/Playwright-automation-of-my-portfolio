@@ -1,0 +1,132 @@
+<testsuites id="" name="" tests="6" failures="3" skipped="0" errors="0" time="37.274725">
+<testsuite name="login.spec.ts" timestamp="2025-10-06T07:52:05.222Z" hostname="Chromium" tests="2" failures="1" skipped="0" time="36.232" errors="0">
+<testcase name="ZuhaibMushtaq.in - Basic Page Validation › should open homepage successfully" classname="login.spec.ts" time="1.097">
+</testcase>
+<testcase name="Click - Download Resume › should navigate to resume link" classname="login.spec.ts" time="35.135">
+<failure message="login.spec.ts:28:7 should navigate to resume link" type="FAILURE">
+<![CDATA[  [Chromium] › login.spec.ts:28:7 › Click - Download Resume › should navigate to resume link ───────
+
+    Test timeout of 30000ms exceeded.
+
+    TimeoutError: page.waitForLoadState: Timeout 30000ms exceeded.
+    =========================== logs ===========================
+      "commit" event fired
+      "networkidle" event fired
+    ============================================================
+
+      40 |     ]);
+      41 |
+    > 42 |     await newPage.waitForLoadState('load');
+         |                   ^
+      43 |
+      44 |     // Check URL ends with .pdf
+      45 |     await expect(newPage).toHaveURL(/.*\.pdf$/i);
+        at C:\playwright-framework\tests\login.spec.ts:42:19
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\login-Click---Download-Resume-should-navigate-to-resume-link-Chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\login-Click---Download-Resume-should-navigate-to-resume-link-Chromium\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\login-Click---Download-Resume-should-navigate-to-resume-link-Chromium\test-failed-1.png]]
+
+[[ATTACHMENT|..\test-results\login-Click---Download-Resume-should-navigate-to-resume-link-Chromium\error-context.md]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="login.spec.ts" timestamp="2025-10-06T07:52:05.222Z" hostname="Firefox" tests="2" failures="1" skipped="0" time="4.206" errors="0">
+<testcase name="ZuhaibMushtaq.in - Basic Page Validation › should open homepage successfully" classname="login.spec.ts" time="2.576">
+</testcase>
+<testcase name="Click - Download Resume › should navigate to resume link" classname="login.spec.ts" time="1.63">
+<failure message="login.spec.ts:28:7 should navigate to resume link" type="FAILURE">
+<![CDATA[  [Firefox] › login.spec.ts:28:7 › Click - Download Resume › should navigate to resume link ────────
+
+    Error: expect(page).toHaveURL(expected) failed
+
+    Expected pattern: /.*\.pdf$/i
+    Received string:  ""
+
+    Call log:
+      - Expect "toHaveURL" with timeout 5000ms
+
+
+      43 |
+      44 |     // Check URL ends with .pdf
+    > 45 |     await expect(newPage).toHaveURL(/.*\.pdf$/i);
+         |                           ^
+      46 |
+      47 |     // Remove body text assertion for PDF
+      48 |   });
+        at C:\playwright-framework\tests\login.spec.ts:45:27
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\login-Click---Download-Resume-should-navigate-to-resume-link-Firefox\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\login-Click---Download-Resume-should-navigate-to-resume-link-Firefox\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\login-Click---Download-Resume-should-navigate-to-resume-link-Firefox\test-failed-1.png]]
+
+[[ATTACHMENT|..\test-results\login-Click---Download-Resume-should-navigate-to-resume-link-Firefox\error-context.md]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="login.spec.ts" timestamp="2025-10-06T07:52:05.222Z" hostname="WebKit" tests="2" failures="1" skipped="0" time="8.135" errors="0">
+<testcase name="ZuhaibMushtaq.in - Basic Page Validation › should open homepage successfully" classname="login.spec.ts" time="1.083">
+</testcase>
+<testcase name="Click - Download Resume › should navigate to resume link" classname="login.spec.ts" time="7.052">
+<failure message="login.spec.ts:28:7 should navigate to resume link" type="FAILURE">
+<![CDATA[  [WebKit] › login.spec.ts:28:7 › Click - Download Resume › should navigate to resume link ─────────
+
+    Error: expect(page).toHaveURL(expected) failed
+
+    Expected pattern: /.*\.pdf$/i
+    Received string:  ""
+    Timeout: 5000ms
+
+    Call log:
+      - Expect "toHaveURL" with timeout 5000ms
+        - waiting for" https://www.zuhaibmushtaq.in/Zuhaib%20Mushtaq.pdf" navigation to finish...
+
+
+      43 |
+      44 |     // Check URL ends with .pdf
+    > 45 |     await expect(newPage).toHaveURL(/.*\.pdf$/i);
+         |                           ^
+      46 |
+      47 |     // Remove body text assertion for PDF
+      48 |   });
+        at C:\playwright-framework\tests\login.spec.ts:45:27
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\login-Click---Download-Resume-should-navigate-to-resume-link-WebKit\test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\login-Click---Download-Resume-should-navigate-to-resume-link-WebKit\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\login-Click---Download-Resume-should-navigate-to-resume-link-WebKit\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\login-Click---Download-Resume-should-navigate-to-resume-link-WebKit\test-failed-2.png]]
+
+[[ATTACHMENT|..\test-results\login-Click---Download-Resume-should-navigate-to-resume-link-WebKit\test-failed-1.png]]
+
+[[ATTACHMENT|..\test-results\login-Click---Download-Resume-should-navigate-to-resume-link-WebKit\error-context.md]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>
